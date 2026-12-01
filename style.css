@@ -1,0 +1,15 @@
+:root {
+    --backgroundCouleur: white;
+}
+
+body {
+    background-color: var(--backgroundCouleur);
+}
+
+body.darktheme {
+    --backgroundCouleur: rgb(84, 83, 83);
+}
+
+.fait {
+    text-decoration: line-through;
+}
